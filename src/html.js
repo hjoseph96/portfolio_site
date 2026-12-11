@@ -20,13 +20,13 @@ export default function HTML(props) {
         <meta property="og:title" content="Herbert Joseph | CEO @ Makeshift Software" />
         <meta property="og:description" content="7x Technical Founder" />
         <meta property="og:url" content="https://herbertjoseph.com/" />
-        <meta property="og:image" content="https://herbertjoseph.com/hj_opengraph.png" />
+        <meta property="og:image" content="https://herbertjoseph.com/static/hj_opengraph.png" />
         <meta property="og:site_name" content="herbertjoseph" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Herbert Joseph | CEO @ Makeshift Software" />
         <meta name="twitter:description" content="7x Technical Founder" />
-        <meta name="twitter:image" content="https://herbertjoseph.com/hj_opengraph.png" />
+        <meta name="twitter:image" content="https://herbertjoseph.com/static/hj_opengraph.png" />
         <meta name="twitter:site" content="@taicho" />
         {props.headComponents}
       </head>
