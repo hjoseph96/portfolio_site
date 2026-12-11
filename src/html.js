@@ -16,7 +16,6 @@ export default function HTML(props) {
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://herbertjoseph.com/" />
 
-        <!-- Open Graph / Facebook -->
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Herbert Joseph | CEO @ Makeshift Software" />
         <meta property="og:description" content="7x Technical Founder" />
@@ -24,7 +23,6 @@ export default function HTML(props) {
         <meta property="og:image" content="https://herbertjoseph.com/public/hj_opengraph.png" />
         <meta property="og:site_name" content="herbertjoseph" />
 
-        <!-- Twitter -->
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Herbert Joseph | CEO @ Makeshift Software" />
         <meta name="twitter:description" content="7x Technical Founder" />
